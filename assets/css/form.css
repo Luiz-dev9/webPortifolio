@@ -1,0 +1,113 @@
+/* Container principal */
+#cadastra {
+    background-color: #ffffff;
+    padding: 32px 42px;
+    border-radius: 14px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.12);
+    max-width: 450px;
+    margin: 20px auto;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Título */
+#cadastra h3 {
+    text-align: center;
+    color: #2c2c2c;
+    margin-bottom: 25px;
+    font-size: 1.6em;
+    font-weight: 700;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+/* Labels */
+#cadastra label {
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 14px;
+    color: #444;
+    font-weight: 600;
+    font-size: 0.96em;
+}
+
+/* Inputs */
+#cadastra input[type="text"],
+#cadastra input[type="email"],
+#cadastra select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 5px;
+    border: 1px solid #d4d4d4;
+    border-radius: 8px;
+    font-size: 1em;
+    background-color: #fafafa;
+    transition: 0.25s ease;
+}
+
+#cadastra input:focus,
+#cadastra select:focus {
+    border-color: #007bff;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.22);
+    outline: none;
+}
+
+/* Botões */
+#cadastra button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.05em;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+/* Botão Enviar */
+#cadastra button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+}
+
+#cadastra button[type="submit"]:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Botão Fechar */
+#cadastra #fechar {
+    background-color: #6c757d;
+    color: white;
+    margin-top: 12px;
+}
+
+#cadastra #fechar:hover {
+    background-color: #565e64;
+    transform: translateY(-2px);
+}
+
+
+@media (max-width: 480px) {
+    #cadastra {
+        padding: 22px;
+        border-radius: 10px;
+        margin: 10px;
+    }
+
+    #cadastra h3 {
+        font-size: 1.3em;
+    }
+
+    #cadastra input,
+    #cadastra select {
+        padding: 10px;
+        font-size: 0.95em;
+    }
+
+    #cadastra button {
+        padding: 12px;
+        font-size: 1em;
+    }
+}
